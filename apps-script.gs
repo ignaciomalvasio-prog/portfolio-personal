@@ -5,7 +5,7 @@ const SHEET_ID = '1y_172i5-JwFvpvQTyalqzUUOf1z5yeNNJX9xbVtDqqw';
 const RANGOS = {
   resumen: 'INICIO!B3:M6',
   evolucion: 'INICIO!B31:G45',
-  resultados: 'INICIO!B48:H60',
+  resultados: 'INICIO!B48:H66',
   portfolio: 'PORTFOLIO!B5:BZ40',
   on: 'ON!A1:L250',
   bonos: 'BONOS!A1:N250',
